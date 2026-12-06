@@ -32,6 +32,45 @@ A canvas-rendered infinite grid where each cell is a user's "panel." Built as a 
 
 Vanilla JS + Canvas 2D. No dependencies, no build tools, no server. Everything lives in `gridwork.html`.
 
+## Videos
+
+Every clip is a file in the repository root, on disk next to `gridwork.html`. Paths below are from that root. Five clips are over GitHub's 100 MB limit, so git stores a pointer and the file itself stays local, uploaded through Git LFS (`.gitattributes`). The other twenty are ordinary files in git.
+
+### Local copies (Git LFS)
+
+| Path | Size |
+|---|---|
+| `videoplayback.mp4` | 203.3 MB |
+| `videoplayback12.mp4` | 116.9 MB |
+| `videoplayback15.mp4` | 243.2 MB |
+| `videoplayback20.mp4` | 172.8 MB |
+| `videoplayback24.mp4` | 189.4 MB |
+
+### In git
+
+| Path | Size |
+|---|---|
+| `videoplayback1.mp4` | 6.3 MB |
+| `videoplayback2.mp4` | 5.4 MB |
+| `videoplayback3.mp4` | 4.2 MB |
+| `videoplayback4.mp4` | 4.3 MB |
+| `videoplayback5.mp4` | 3.9 MB |
+| `videoplayback6.mp4` | 4.1 MB |
+| `videoplayback7.mp4` | 3.6 MB |
+| `videoplayback8.mp4` | 1.3 MB |
+| `videoplayback9.mp4` | 5.3 MB |
+| `videoplayback10.mp4` | 4.2 MB |
+| `videoplayback11.mp4` | 4.3 MB |
+| `videoplayback13.mp4` | 72.5 MB |
+| `videoplayback14.mp4` | 1.1 MB |
+| `videoplayback16.mp4` | 26.1 MB |
+| `videoplayback17.mp4` | 75.6 MB |
+| `videoplayback18.mp4` | 50.8 MB |
+| `videoplayback19.mp4` | 44.9 MB |
+| `videoplayback21.mp4` | 14.6 MB |
+| `videoplayback22.mp4` | 12.2 MB |
+| `videoplayback23.mp4` | 81.4 MB |
+
 ## Repo
 
 Public. https://github.com/aytaoLimited/panels
