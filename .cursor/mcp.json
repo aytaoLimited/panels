@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rcrt-panelz": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "https://rcrt.myxub.cloud/next/connect/rcrt-mcp.tgz",
+        "serve",
+        "https://rcrt.myxub.cloud/next/s/371b395d-a31d-4d83-b02f-038036b9c7d1"
+      ]
+    }
+  }
+}
